@@ -1,0 +1,18 @@
+ h2{
+            color: green;
+        }
+        p{
+            color: red;
+        }
+        .heading {
+            background-color: lightgreen
+        }
+        #para {
+            background-color: blueviolet;
+        }
+        .container {
+            background-color: blue;
+        }
+        #x {
+            background-color: blue;
+        }
